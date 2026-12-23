@@ -1,0 +1,18 @@
+# Build output
+build/
+classes/
+gen/
+out/
+*.apk
+*.idsig
+
+# Local files
+local/
+.DS_Store
+
+# Signing keys and secrets
+*.keystore
+*.jks
+.env
+.env.*
+!.env.example
